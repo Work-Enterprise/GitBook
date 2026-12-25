@@ -1,0 +1,47 @@
+---
+description: >-
+  Как настроить связку Astro + GSAP + Tailwind CSS для GitHub Pages на примере
+  сайта организации Work-Enterprise
+---
+
+# Astro + GSAP + Tailwind CSS — настройка
+
+Сайт организации: https://work-enterprise.github.io/work20mb.github.io/\
+Репозиторий: https://github.com/Work-Enterprise/work20mb.github.io\
+Стек: Astro 5, GSAP 3, Tailwind CSS 4, GitHub Pages, GitHub Actions.\
+\
+\## 1. Установка\
+\
+Требуется Node.js 20 и npm.\
+\
+npm install astro gsap tailwindcss @tailwindcss/vite\
+\
+В package.json нужны скрипты dev, build и preview, запускающие astro dev, astro build и astro preview.\
+\
+\## 2. Структура проекта\
+\
+\- package.json — зависимости и скрипты\
+\- astro.config.mjs — конфигурация Astro, Tailwind и GitHub Pages\
+\- src/pages/index.astro — главная страница «Инструкции — система Mykhailo» с 8 карточками разделов\
+\- src/styles/global.css — подключение Tailwind и тема\
+\- .github/workflows/deploy.yml — сборка и деплой на GitHub Pages\
+\
+\## 3. Конфиг под GitHub Pages\
+\
+В astro.config.mjs укажите site и base. Для организации Work-Enterprise и репозитория work20mb.github.io адрес сайта — https://work-enterprise.github.io/work20mb.github.io/, поэтому site равен https://work-enterprise.github.io, а base равен /work20mb.github.io. Tailwind подключается плагином @tailwindcss/vite в секции vite.plugins.\
+\
+\## 4. Tailwind CSS\
+\
+В src/styles/global.css первая строка импортирует Tailwind: @import "tailwindcss";. Свои цвета и шрифт задаются в блоке @theme, после чего доступны классы вида bg-bg, text-ink, text-accent и from-accent. Файл стилей импортируется в начале src/pages/index.astro.\
+\
+\## 5. GSAP-анимации\
+\
+GSAP импортируется в клиентском script внутри index.astro вместе с плагином ScrollTrigger. Hero-блок анимируется при загрузке: gsap.from по селектору .hero-anim с прозрачностью, сдвигом по Y и stagger. Карточки разделов анимируются при прокрутке: gsap.from по селектору .card с scrollTrigger на секции #sections и стартом top 80%.\
+\
+\## 6. GitHub Actions деплой\
+\
+Workflow .github/workflows/deploy.yml запускается при push в main и вручную. Job build: checkout, setup-node 20, npm install, npm run build, upload-pages-artifact с папкой dist. Job deploy публикует артефакт через actions/deploy-pages. Нужны permissions: contents read, pages write, id-token write. В настройках репозитория Settings — Pages источником должен быть GitHub Actions.\
+\
+\## 7. Проверка\
+\
+После push откройте вкладку Actions и дождитесь успешного завершения workflow «Deploy Astro site to GitHub Pages». Затем проверьте сайт организации: https://work-enterprise.github.io/work20mb.github.io/ — должна открыться страница «Инструкции — система Mykhailo» с анимациями hero и карточек.<br>
