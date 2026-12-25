@@ -3,20 +3,6 @@ site:
   title: Knowledge Base
   structure:
     - type: section
-      key: section-2
-      title: Product Docs
-      path: product-docs
-      description: ""
-      default: true
-      children:
-        - type: space
-          key: space-2
-          title: Product Docs
-          path: product-docs
-          default: true
-          content:
-            directory: ./product-docs
-    - type: section
       key: section-3
       title: Help Center
       path: help-center
@@ -32,6 +18,7 @@ site:
       key: section-1
       title: Knowledge Base
       path: knowledge-base
+      default: true
       children:
         - type: space
           key: space-1
