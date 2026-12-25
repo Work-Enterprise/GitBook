@@ -1,6 +1,7 @@
 # Table of contents
 
 * [📚 Инструкции — система Mykhailo](README.md)
+* [Лазанья — рецепт](lazanya-recept.md)
 * [Astro + GSAP + Tailwind CSS — настройка](astro-+-gsap-+-tailwind-css-nastroika.md)
 
 ## Система <a href="#systema" id="systema"></a>
