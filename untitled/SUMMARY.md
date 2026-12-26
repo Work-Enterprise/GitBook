@@ -30,7 +30,7 @@
 ## Система <a href="#systema" id="systema"></a>
 
 * [🧭 Обзор системы](systema/obzor-sistemy.md)
-* [🧩 Mykhailo Framework 1.0](systema/mykhailo-framework.md)
+* [🧩 Mykhailo Framework 1.1](systema/mykhailo-framework.md)
 * [🗂 PARA](systema/para.md)
 * [✅ GTD](systema/gtd.md)
 * [Scilab — численные вычисления](systema/scilab-chislennye-vychisleniya.md)
