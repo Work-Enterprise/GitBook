@@ -29,4 +29,9 @@ NVIDIA RTX AI\
 • Telemart обзор RTX AI.\
 \
 Granola — https://granola.ai/pricing, Readwise — https://readwise.io/welcome, PlayHub — https://playhub.com\
-Perplexity — https://perplexity.ai, portable-computer, products/computer.Bardeen — https://www.bardeen.ai/
+Perplexity — https://perplexity.ai, portable-computer, products/computer.Bardeen — https://www.bardeen.ai/\
+\
+Dev-инструменты: Context7 — https://context7.com, Dynatrace, Firebase, Mobbin (только базовые домены, без OAuth-параметров).\
+Xbox для ПК, Steam/Battle.net/Epic/GeForce NOW/Boosteroid, xbox.com microsoft-store, «Мои программы».\
+OpenAI, Google Analytics, аналог бізнес-профілів Google для ChatGPT.\
+Anthropic Claude Sheets, Claude Whiteboards, Claude Data.
