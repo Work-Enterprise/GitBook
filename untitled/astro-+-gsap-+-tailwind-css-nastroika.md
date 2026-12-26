@@ -67,4 +67,10 @@ PARA: Resource, область «Работа и инженерия».\
 \
 Конструкторы: Ghost, GitHub Pages, WordPress, Wix, Webflow, Framer, Readymag.\
 Портфолио: Behance, Dribbble, Adobe Portfolio, Notion+Super, Bento.me, Carbonmade, Pinterest.\
-Также: WebsitePlanet project management, NetCom Learning certifications, YouTube playlist.
+Также: WebsitePlanet project management, NetCom Learning certifications, YouTube playlist.\
+\
+Bash vs PowerShell — экосистемы\
+Bash: Linux/macOS, текстовые потоки, POSIX-утилиты, скрипты и CI. PowerShell: Windows и кроссплатформенно, объектный конвейер, администрирование Microsoft/Windows. Выбор по платформе и экосистеме: серверы и контейнеры — Bash; Windows/M365 администрирование — PowerShell.\
+\
+Markdown — LinkedIn pulse\
+Markdown для LinkedIn pulse: заголовки, списки, ссылки и выделение; перед публикацией проверить рендер, так как LinkedIn ограниченно поддерживает Markdown.

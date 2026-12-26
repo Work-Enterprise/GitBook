@@ -17,4 +17,10 @@ Wix\
 Symphony, SEO/GEO, Wixel. Поддержка: https://support.wix.com\
 Вход: Apple Passwords, Windows Hello / Touch ID / Face ID. Пароли и ключи здесь не хранятся.\
 \
-PARA: Resource, область «Обучение и развитие».
+PARA: Resource, область «Обучение и развитие».\
+\
+CodeMonkey\
+CodeMonkey — interactive CS tools: https://codemonkey.com (без рекламных параметров). Направления: Python, Coding Adventure, JavaScript, CoffeeScript. Дополнительно: plix.mit.edu.\
+\
+Курсы: deftech и Mechatroniker\
+15+ курсів deftech — dou.ua (без рекламных параметров). Mechatroniker Weiterbildung — itcareerhub.de (без рекламных параметров).

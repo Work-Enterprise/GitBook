@@ -29,6 +29,9 @@
 * [🧭 Обзор системы](systema/obzor-sistemy.md)
 * [🗂 PARA](systema/para.md)
 * [✅ GTD](systema/gtd.md)
+* [Scilab — численные вычисления](systema/scilab-chislennye-vychisleniya.md)
+* [Blockly — визуальное программирование](systema/blockly-vizualnoe-programmirovanie.md)
+* [SharePoint Online — план администратора](systema/sharepoint-online-plan-administratora.md)
 
 ## Управление
 
