@@ -82,4 +82,22 @@ SendPulse, портфолио и Bento.me\
 SendPulse — вариант для сайта-портфолио и коммуникации с аудиторией; Bento.me — страница-хаб ссылок портфолио. Связка для сайт-хаба: основная страница, портфолио и ссылки на профили. PARA: Resource, область «Работа и инженерия».\
 \
 Kit — маркетинг и рассылка\
-Kit: тарифы и условия — https://kit.com/pricing . Сервис email-маркетинга и рассылки для аудитории сайта; перед выбором проверить лимиты подписчиков и функции автоматизации. PARA: Resource, область «Цифровые аккаунты и сервисы».
+Kit: тарифы и условия — https://kit.com/pricing . Сервис email-маркетинга и рассылки для аудитории сайта; перед выбором проверить лимиты подписчиков и функции автоматизации. PARA: Resource, область «Цифровые аккаунты и сервисы».\
+\
+Developer-сайт — домен, хостинг и блог\
+Developer-сайт: домен, GitHub Pages, Vercel, Netlify и WordPress-блог как варианты сайт-хаба. PARA: Resource, область «Работа и инженерия».\
+\
+Headless CMS — Strapi, Ghost, Sanity, Directus\
+Headless CMS: Strapi, Ghost, Sanity, Directus; связка WordPress + Netlify, WP2Static и Jamstack (https://jamstack.org), хостинг Netlify (https://netlify.com). PARA: Resource, область «Работа и инженерия».\
+\
+Site.pro — конструктор сайтов\
+Site.pro — конструктор для сайт-хаба и быстрых страниц. PARA: Resource, область «Работа и инженерия».\
+\
+PythonAnywhere — dev и хостинг, virtualenv\
+PythonAnywhere: хостинг Python-приложений и virtualenv; личный поддомен хранится только в Notion. PARA: Resource, область «Работа и инженерия».\
+\
+IDE Visual Studio — dev\
+Visual Studio — IDE для разработки. PARA: Resource, область «Работа и инженерия».\
+\
+Citizen Development — SeaTable и RPA PIX\
+Citizen Development: SeaTable и RPA PIX для гражданской разработки и автоматизации без глубокой разработки. PARA: Resource, область «Работа и инженерия».

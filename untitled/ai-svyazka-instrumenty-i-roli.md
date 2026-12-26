@@ -16,4 +16,7 @@
 PARA: Resource, область «Обучение и развитие».Mistral AIMistral AI — https://mistral.ai — AI-инструмент для моделей и ассистентов.\
 \
 IBM Watson и watsonx — AI-инструменты\
-IBM Watson; watsonx data governance — https://watsonx.ai/data/governance — управление данными и AI в watsonx. PARA: Resource, область «Цифровые аккаунты и сервисы».
+IBM Watson; watsonx data governance — https://watsonx.ai/data/governance — управление данными и AI в watsonx. PARA: Resource, область «Цифровые аккаунты и сервисы».\
+\
+Kimi — AI-инструмент\
+Kimi — https://kimi-claw.com . PARA: Resource, область «Цифровые аккаунты и сервисы».

@@ -79,4 +79,7 @@ OpenBot — https://openbot.run\
 Droid, Factory, Pi, Oh My Pi — https://omp.sh, Poolside, Cline, Claude Code, OpenCode, Copilot CLI, Qwen Code, DeepSeek Harness, Hermes, Cua Driver, Devin, DeepWiki.\
 \
 OpenClaw — browser automation, LinkedIn pulse\
-OpenClaw: автоматизация браузера для задач AI-агента; тема для LinkedIn pulse — сценарии, ограничения и безопасность браузерной автоматизации. Личные аккаунты и секреты в публичный раздел не включать. PARA: Resource, область «Цифровые аккаунты и сервисы».
+OpenClaw: автоматизация браузера для задач AI-агента; тема для LinkedIn pulse — сценарии, ограничения и безопасность браузерной автоматизации. Личные аккаунты и секреты в публичный раздел не включать. PARA: Resource, область «Цифровые аккаунты и сервисы».\
+\
+Дополнение AI-агенты — ZeroClaw, PicoClaw, Cline, Manus\
+Дополнение к списку выше без дублей: ZeroClaw, PicoClaw, NanoClaw, Cline, Open Interpreter, RISC-V, Manus и Microsoft Agent Framework. PARA: Resource, область «Цифровые аккаунты и сервисы».

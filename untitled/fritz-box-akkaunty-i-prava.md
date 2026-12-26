@@ -18,4 +18,7 @@ Cisco и Webex — сети и инструменты\
 Cisco — https://cisco.com — сетевое оборудование и инструменты; Webex App Hub — https://apphub.webex.com — приложения и интеграции Webex. PARA: Resource, область «Работа и инженерия».\
 \
 Smart Home Expo — умный дом\
-Smart Home Expo — https://smarthomeexpo.pl — выставка и материалы по умному дому. PARA: Resource, область «Дом и быт».
+Smart Home Expo — https://smarthomeexpo.pl — выставка и материалы по умному дому. PARA: Resource, область «Дом и быт».\
+\
+Аналоги Tailscale — Headscale, WireGuard, Netbird\
+Аналоги Tailscale: Headscale, WireGuard, Cloudflare Tunnel, Netbird и Twingate. PARA: Resource, область «Цифровые аккаунты и сервисы».
