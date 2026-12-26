@@ -13,4 +13,7 @@
 • DeepSeek / Qwen — логика и код\
 • Cursor — AI-редактор кода\
 \
-PARA: Resource, область «Обучение и развитие».Mistral AIMistral AI — https://mistral.ai — AI-инструмент для моделей и ассистентов.
+PARA: Resource, область «Обучение и развитие».Mistral AIMistral AI — https://mistral.ai — AI-инструмент для моделей и ассистентов.\
+\
+IBM Watson и watsonx — AI-инструменты\
+IBM Watson; watsonx data governance — https://watsonx.ai/data/governance — управление данными и AI в watsonx. PARA: Resource, область «Цифровые аккаунты и сервисы».

@@ -29,4 +29,7 @@ OAuth: xAI Grok, GitHub Copilot. Разработчики моделей API: Op
 \
 LM Studio\
 \
-https://lmstudio.ai — модели Gemma 3 QAT 1B, Gemma 4 Mobile E2B 2,4 GB. PocketPal AI, Similarweb, Context7 install, LM Link, Tailscale VPN, LM Studio Bionic.
+https://lmstudio.ai — модели Gemma 3 QAT 1B, Gemma 4 Mobile E2B 2,4 GB. PocketPal AI, Similarweb, Context7 install, LM Link, Tailscale VPN, LM Studio Bionic.\
+\
+Airtable — базы данных\
+Airtable — https://airtable.com — облачные базы данных и таблицы для учёта и автоматизации; аккаунтная ссылка хранится только в Notion. PARA: Resource, область «Цифровые аккаунты и сервисы».

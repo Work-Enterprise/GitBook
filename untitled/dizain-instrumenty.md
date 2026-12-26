@@ -17,4 +17,7 @@ PARA: Resource, область «Досуг, путешествия и твор�
 \
 Adobe\
 \
-Acrobat Reader, Acrobat, Creative Cloud Libraries, Adobe Cloud, форматы PSDC/AIC, временный буфер.
+Acrobat Reader, Acrobat, Creative Cloud Libraries, Adobe Cloud, форматы PSDC/AIC, временный буфер.\
+\
+Веб-дизайнер — ITStep, GoIT, Neoversity\
+Обучение веб-дизайну: ITStep, GoIT и Neoversity — варианты курсов и программ для сравнения. PARA: Resource, область «Обучение и развитие».

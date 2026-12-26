@@ -23,4 +23,7 @@ CodeMonkey\
 CodeMonkey — interactive CS tools: https://codemonkey.com (без рекламных параметров). Направления: Python, Coding Adventure, JavaScript, CoffeeScript. Дополнительно: plix.mit.edu.\
 \
 Курсы: deftech и Mechatroniker\
-15+ курсів deftech — dou.ua (без рекламных параметров). Mechatroniker Weiterbildung — itcareerhub.de (без рекламных параметров).
+15+ курсів deftech — dou.ua (без рекламных параметров). Mechatroniker Weiterbildung — itcareerhub.de (без рекламных параметров).\
+\
+Немецкий язык — Tessloff и Auer Verlag\
+Немецкий язык: учебные материалы издательств Tessloff — https://tessloff.com и Auer Verlag — https://auer-verlag.de . PARA: Resource, область «Обучение и развитие».

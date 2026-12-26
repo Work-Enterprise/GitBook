@@ -76,4 +76,7 @@ OpenBot — https://openbot.run\
 \
 Терминальные агенты (Ollama)\
 \
-Droid, Factory, Pi, Oh My Pi — https://omp.sh, Poolside, Cline, Claude Code, OpenCode, Copilot CLI, Qwen Code, DeepSeek Harness, Hermes, Cua Driver, Devin, DeepWiki.
+Droid, Factory, Pi, Oh My Pi — https://omp.sh, Poolside, Cline, Claude Code, OpenCode, Copilot CLI, Qwen Code, DeepSeek Harness, Hermes, Cua Driver, Devin, DeepWiki.\
+\
+OpenClaw — browser automation, LinkedIn pulse\
+OpenClaw: автоматизация браузера для задач AI-агента; тема для LinkedIn pulse — сценарии, ограничения и безопасность браузерной автоматизации. Личные аккаунты и секреты в публичный раздел не включать. PARA: Resource, область «Цифровые аккаунты и сервисы».
