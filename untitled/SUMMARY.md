@@ -1,6 +1,18 @@
 # Table of contents
 
 * [📚 Инструкции — система Mykhailo](README.md)
+* [Gemini — настройка и промт](gemini-nastroika-i-promt.md)
+* [Linear MCP — подключение к Muse](linear-mcp-podklyuchenie-k-muse.md)
+* [Slack — AI-агенты](slack-ai-agenty.md)
+* [Flux — Black Forest Labs](flux-black-forest-labs.md)
+* [AI-связка — инструменты и роли](ai-svyazka-instrumenty-i-roli.md)
+* [AnythingLLM — векторная база LanceDB](anythingllm-vektornaya-baza-lancedb.md)
+* [Telegram Bot API](telegram-bot-api.md)
+* [AI Skills — GitHub Copilot и NVIDIA](ai-skills-github-copilot-i-nvidia.md)
+* [3D и AI-инструменты — Tripo, Meshy](3d-i-ai-instrumenty-tripo-meshy.md)
+* [DeepL — перевод](deepl-perevod.md)
+* [AI-агенты — Goose, Vellum](ai-agenty-goose-vellum.md)
+* [Google Maps — Maps Experience MCP](google-maps-maps-experience-mcp.md)
 * [Лазанья — рецепт](lazanya-recept.md)
 * [Astro + GSAP + Tailwind CSS — настройка](astro-+-gsap-+-tailwind-css-nastroika.md)
 

@@ -44,4 +44,21 @@ Workflow .github/workflows/deploy.yml запускается при push в main
 \
 \## 7. Проверка\
 \
-После push откройте вкладку Actions и дождитесь успешного завершения workflow «Deploy Astro site to GitHub Pages». Затем проверьте сайт организации: https://work-enterprise.github.io/work20mb.github.io/ — должна открыться страница «Инструкции — система Mykhailo» с анимациями hero и карточек.<br>
+После push откройте вкладку Actions и дождитесь успешного завершения workflow «Deploy Astro site to GitHub Pages». Затем проверьте сайт организации: https://work-enterprise.github.io/work20mb.github.io/ — должна открыться страница «Инструкции — система Mykhailo» с анимациями hero и карточек.\
+\
+\
+Сайт-хаб: выбор платформы\
+\
+Платформа — роль\
+• Astro/Next.js + Vercel — основной сайт-хаб, полный контроль, домен и поддомены.\
+• Framer — быстрый дизайн и лендинги.\
+• Webflow — визуальная CMS и маркетинг.\
+• Carrd / Notion Super.so — простые страницы поверх Notion.\
+• Tilda — быстрые лендинги и формы.\
+\
+Архитектура: основной домен — хаб, поддомены — сервисы и разделы. Формы — HubSpot. Консолидация Wix: перенести содержимое и редиректы на выбранную платформу, не держать параллельные версии.\
+\
+Ссылки: https://astro.build, https://framer.com, https://webflow.com, https://super.so, https://vercel.com, https://docs.astro.build/en/guides/deploy/vercel\
+Хостинг-альтернативы: Netlify, Cloudflare Pages/Workers, Render, Railway, Fly.io.\
+\
+PARA: Resource, область «Работа и инженерия».

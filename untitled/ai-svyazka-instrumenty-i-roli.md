@@ -1,0 +1,16 @@
+# AI-связка — инструменты и роли
+
+Базовая связка: ChatGPT — универсал, Claude — код и текст, Perplexity — ресерч. Расширение: Gemini — контекст и Google, NotebookLM — свои документы, Midjourney/Flux — картинки, DeepSeek/Qwen — логика и код, Cursor — AI-редактор кода.\
+\
+Инструмент — суперсила\
+\
+• ChatGPT — универсальные задачи\
+• Claude — код и текст\
+• Perplexity — ресерч\
+• Gemini — длинный контекст и сервисы Google\
+• NotebookLM — работа со своими документами\
+• Midjourney / Flux — генерация картинок\
+• DeepSeek / Qwen — логика и код\
+• Cursor — AI-редактор кода\
+\
+PARA: Resource, область «Обучение и развитие».
