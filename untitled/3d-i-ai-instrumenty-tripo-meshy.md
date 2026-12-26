@@ -29,4 +29,4 @@ NVIDIA RTX AI\
 • Telemart обзор RTX AI.\
 \
 Granola — https://granola.ai/pricing, Readwise — https://readwise.io/welcome, PlayHub — https://playhub.com\
-Perplexity — https://perplexity.ai, portable-computer, products/computer.
+Perplexity — https://perplexity.ai, portable-computer, products/computer.Bardeen — https://www.bardeen.ai/

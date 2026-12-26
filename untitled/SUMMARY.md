@@ -1,6 +1,7 @@
 # Table of contents
 
 * [📚 Инструкции — система Mykhailo](README.md)
+* [FRITZ!Box — аккаунты и права](fritz-box-akkaunty-i-prava.md)
 * [FreeCAD и 3D](freecad-i-3d.md)
 * [Чат-боты — платформы](chat-boty-platformy.md)
 * [LangChain и альтернативы](langchain-i-alternativy.md)
