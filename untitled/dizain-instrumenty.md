@@ -1,23 +1,40 @@
 # Дизайн — инструменты
 
-• Air — https://air.inc (10 GB)\
-• Canva — https://canva.com\
-• Wix — https://wix.com\
-• Figma — https://figma.com\
-• Behance — https://behance.net\
-• Adobe — https://adobe.com\
-• Cavalry — https://cavalry.studio\
-• Affinity — https://affinity.studio\
-• WordPress CMS — https://wordpress.com\
-• Fiverr Logo — https://fiverr.com\
-• Mira by Fiverr — https://mira.fiverr.com\
-• Onepage — https://app.onepage.io\
+Дизайн, графика и визуальные инструменты\
 \
-PARA: Resource, область «Досуг, путешествия и творчество».\
+Canva, Recraft и другие инструменты для дизайна, логотипов и визуального контента.\
 \
-Adobe\
+\- Canva — быстрое создание дизайна, презентаций, постов для соцсетей, плакатов и прочего по шаблонам.\
+\- Recraft — генерация изображений, иконок, логотипов и векторной графики с помощью ИИ.\
+\- Adobe Acrobat Reader — просмотр PDF-документов.\
+\- Веб-дизайн: обучение и развитие\
 \
-Acrobat Reader, Acrobat, Creative Cloud Libraries, Adobe Cloud, форматы PSDC/AIC, временный буфер.\
+Canva и сайт-визитка\
 \
-Веб-дизайнер — ITStep, GoIT, Neoversity\
-Обучение веб-дизайну: ITStep, GoIT и Neoversity — варианты курсов и программ для сравнения. PARA: Resource, область «Обучение и развитие».
+\- Canva — https://canva.com — дизайн, презентации, соцсети и сайты.\
+\- Сайт-визитка в Canva — https://www.canva.com/ru\_ru/sozdat/sajt — создание простого сайта без кода.\
+\- Canva как аналог Photoshop — https://www.canva.com/ru\_ru/obuchenie/analog-fotoshopa\
+\
+Альтернативы Photoshop\
+\
+\- Photopea — https://www.photopea.com — онлайн-редактор, близкий к Photoshop.\
+\- GIMP — https://www.gimp.org — бесплатный растровый редактор.\
+\- Pixlr X — https://pixlr.com/x/ — онлайн-редактор фото.\
+\- Paint.net — https://www.getpaint.net — редактор для Windows.\
+\- Canva — https://canva.com — шаблоны и быстрый дизайн.\
+\- AliveColors — https://alivecolors.com — фоторедактор AKVIS.\
+\- Sumopaint — https://sumopaint.com — онлайн-рисование и редактирование.\
+\
+PDF-инструменты\
+\
+\- Acrobat Reader — просмотр PDF; Adobe-набор: Photoshop, Illustrator, Premiere Pro.\
+\- Sumatra PDF — https://www.sumatrapdfreader.org — лёгкий просмотрщик PDF для Windows.\
+\- PDF24 — https://tools.pdf24.org — онлайн-инструменты PDF.\
+\- Foxit — https://www.foxit.com — PDF Reader/Editor.\
+\- Smallpdf PDF Reader — https://smallpdf.com/ru/pdf-reader\
+\- OCR — распознавание текста в сканах и PDF; проверять результат вручную.\
+\
+Почта\
+\
+\- Roundcube — https://roundcube.net — веб-интерфейс почты (webmail) для IMAP. Личные адреса и пароли здесь не хранятся.
+

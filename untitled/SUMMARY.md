@@ -31,7 +31,7 @@
 
 * [🧭 Обзор системы](systema/obzor-sistemy.md)
 * [🧩 Mykhailo Framework 1.2](systema/mykhailo-framework.md)
-* [🗂 PARA](systema/para.md)
+* [🗂️ PARA](systema/para.md)
 * [✅ GTD](systema/gtd.md)
 * [Scilab — численные вычисления](systema/scilab-chislennye-vychisleniya.md)
 * [Blockly — визуальное программирование](systema/blockly-vizualnoe-programmirovanie.md)
@@ -39,7 +39,8 @@
 
 ## Управление
 
-* [🎛 Dashboard управления](upravlenie/dashboard-upravleniya.md)
+* [🎛️ Dashboard управления](upravlenie/dashboard-upravleniya.md)
+* [Базы данных — PostgreSQL и MySQL](upravlenie/bazy-dannykh-postgresql-i-mysql.md)
 * [👥 Отделы и команды](upravlenie/otdely-i-komandy.md)
 * [📐 Эталон правил](upravlenie/etalon-pravil.md)
 
