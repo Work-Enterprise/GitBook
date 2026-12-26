@@ -10,6 +10,8 @@
 * [Telegram Bot API](telegram-bot-api.md)
 * [AI Skills — GitHub Copilot и NVIDIA](ai-skills-github-copilot-i-nvidia.md)
 * [3D и AI-инструменты — Tripo, Meshy](3d-i-ai-instrumenty-tripo-meshy.md)
+* [Дизайн — инструменты](dizain-instrumenty.md)
+* [Обучение и профили](obuchenie-i-profili.md)
 * [DeepL — перевод](deepl-perevod.md)
 * [AI-агенты — Goose, Vellum](ai-agenty-goose-vellum.md)
 * [Google Maps — Maps Experience MCP](google-maps-maps-experience-mcp.md)

@@ -54,4 +54,20 @@ Nanobot\
 https://nanobot.wiki — Python, около 4000 строк, MCP, cron, WebUI.\
 Ссылки: https://deepseek.com/harness, https://reasonix.net, https://qoder.com, https://atomic.chat, https://atomicmail.io, https://atomicagent.io, OpenVINO Intel, гайд myremotemac install-nanobot-mac-mini, Qualcomm Arduino Uno Q, WorkBuddy/CodeBuddy.\
 \
-PARA: Resource, область «Цифровые аккаунты и сервисы».
+PARA: Resource, область «Цифровые аккаунты и сервисы».\
+\
+Dictator / Ollama — тяжёлые нейросети локально\
+\
+VM 2–4 ГБ + 2,5 ГБ диск, Hermes в Linux-VM, защита от удаления файлов и промпт-инъекций, память Hindsight, Telegram.\
+\
+Сравнение сверхлёгких агентов экосистемы Claw\
+\
+Агент — язык — особенность — кому\
+• nanobot — Python — MCP, cron, WebUI — лёгкий старт\
+• ZeroClaw — Rust, 3,4 МБ — минимальный след — слабые устройства\
+• PicoClaw — Sipeed — сверхлёгкий — встраиваемые сценарии\
+• NullClaw — Zig, 678 КБ — минимальный размер — эксперименты\
+• NanoClaw — контейнеры — изоляция — безопасные каналы\
+• Hermes — память — самообучение — личный агент\
+• memU — граф знаний — память — долгий контекст\
+• OpenClaw — комбайн macOS — интеграции — Mac mini

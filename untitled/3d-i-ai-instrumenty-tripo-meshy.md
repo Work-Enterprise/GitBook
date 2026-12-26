@@ -16,4 +16,4 @@
 • Entire — https://entire.com/home\
 • Tuist — https://tuist.dev\
 \
-PARA: Resource, область «Досуг, путешествия и творчество».
+PARA: Resource, область «Досуг, путешествия и творчество».Skydive (OpenAI): https://openai.com/ru-RU/index/meet-skydive/
