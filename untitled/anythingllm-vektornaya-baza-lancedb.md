@@ -21,4 +21,12 @@ Jan AI — офлайн\
 Jan — https://jan.ai — 100% офлайн работа с документами, для закрытых контуров.\
 Рекомендация: Jan AI для общих задач, AnythingLLM для техдокументации, Goose/ZeroClaw для автономного агента.\
 \
-PARA: Resource, области «Цифровые аккаунты и сервисы» и «Работа и инженерия».
+PARA: Resource, области «Цифровые аккаунты и сервисы» и «Работа и инженерия».\
+\
+Провайдеры\
+\
+OAuth: xAI Grok, GitHub Copilot. Разработчики моделей API: OpenAI, Anthropic. Платформы инференса API: OpenRouter, DashScope. Локальные: Ollama, LM Studio, vLLM, Atomic Chat, OpenVINO Intel. Ключи здесь не хранятся.\
+\
+LM Studio\
+\
+https://lmstudio.ai — модели Gemma 3 QAT 1B, Gemma 4 Mobile E2B 2,4 GB. PocketPal AI, Similarweb, Context7 install, LM Link, Tailscale VPN, LM Studio Bionic.

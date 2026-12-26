@@ -16,4 +16,17 @@
 • Entire — https://entire.com/home\
 • Tuist — https://tuist.dev\
 \
-PARA: Resource, область «Досуг, путешествия и творчество».Skydive (OpenAI): https://openai.com/ru-RU/index/meet-skydive/
+PARA: Resource, область «Досуг, путешествия и творчество».Skydive (OpenAI): https://openai.com/ru-RU/index/meet-skydive/\
+\
+Speco — https://speko.com — speech-to-text, LLM, text-to-speech, speech-to-speech.\
+VS Code dev — https://vscode.dev/\
+Modrinth (Minecraft моды) — https://modrinth.com/\
+\
+NVIDIA RTX AI\
+\
+• NVIDIA AI models — https://developer.nvidia.com/ai-models\
+• Neo4j graph database, Writesonic, Poe, Cursor — https://cursor.com/start, HuggingChat, JotMe — https://jotme.io\
+• Telemart обзор RTX AI.\
+\
+Granola — https://granola.ai/pricing, Readwise — https://readwise.io/welcome, PlayHub — https://playhub.com\
+Perplexity — https://perplexity.ai, portable-computer, products/computer.

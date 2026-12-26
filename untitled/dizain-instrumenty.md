@@ -13,4 +13,8 @@
 • Mira by Fiverr — https://mira.fiverr.com\
 • Onepage — https://app.onepage.io\
 \
-PARA: Resource, область «Досуг, путешествия и творчество».
+PARA: Resource, область «Досуг, путешествия и творчество».\
+\
+Adobe\
+\
+Acrobat Reader, Acrobat, Creative Cloud Libraries, Adobe Cloud, форматы PSDC/AIC, временный буфер.

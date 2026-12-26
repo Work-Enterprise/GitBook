@@ -61,4 +61,10 @@ Workflow .github/workflows/deploy.yml запускается при push в main
 Ссылки: https://astro.build, https://framer.com, https://webflow.com, https://super.so, https://vercel.com, https://docs.astro.build/en/guides/deploy/vercel\
 Хостинг-альтернативы: Netlify, Cloudflare Pages/Workers, Render, Railway, Fly.io.\
 \
-PARA: Resource, область «Работа и инженерия».
+PARA: Resource, область «Работа и инженерия».\
+\
+Конструкторы и портфолио\
+\
+Конструкторы: Ghost, GitHub Pages, WordPress, Wix, Webflow, Framer, Readymag.\
+Портфолио: Behance, Dribbble, Adobe Portfolio, Notion+Super, Bento.me, Carbonmade, Pinterest.\
+Также: WebsitePlanet project management, NetCom Learning certifications, YouTube playlist.

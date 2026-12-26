@@ -1,6 +1,10 @@
 # Table of contents
 
 * [📚 Инструкции — система Mykhailo](README.md)
+* [FreeCAD и 3D](freecad-i-3d.md)
+* [Чат-боты — платформы](chat-boty-platformy.md)
+* [LangChain и альтернативы](langchain-i-alternativy.md)
+* [Стек AI-агентов — что есть и пробелы](stek-ai-agentov-chto-est-i-probely.md)
 * [Gemini — настройка и промт](gemini-nastroika-i-promt.md)
 * [Linear MCP — подключение к Muse](linear-mcp-podklyuchenie-k-muse.md)
 * [Slack — AI-агенты](slack-ai-agenty.md)
@@ -14,6 +18,7 @@
 * [Обучение и профили](obuchenie-i-profili.md)
 * [DeepL — перевод](deepl-perevod.md)
 * [AI-агенты — Goose, Vellum](ai-agenty-goose-vellum.md)
+* [Дом, проекты и Google — инструменты](dom-proekty-i-google-instrumenty.md)
 * [Google Maps — Maps Experience MCP](google-maps-maps-experience-mcp.md)
 * [Лазанья — рецепт](lazanya-recept.md)
 * [Astro + GSAP + Tailwind CSS — настройка](astro-+-gsap-+-tailwind-css-nastroika.md)

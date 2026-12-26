@@ -27,4 +27,12 @@ PARA — система организации информации по сте�
 • Разобрать входящие и разложить по PARA.\
 • Завершённое — в Archive.\
 \
-💡 Критерий: информация лежит там, где она будет нужна для действия, а не там, откуда пришла.
+💡 Критерий: информация лежит там, где она будет нужна для действия, а не там, откуда пришла.\
+\
+WIP / Inbox\
+\
+Названия временного буфера: WIP (Work In Progress), Buffer, Scratchpad, Staging, Inbox, Temp, Sandbox, Drafts.\
+\
+Зеркальная структура\
+\
+Названия папок Google Drive = доски Trello. Google News publications: https://news.google.com/publications

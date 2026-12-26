@@ -39,4 +39,4 @@ PARA: Resource, области «Обучение и развитие» и «Ц�
 • Mobbin — https://mobbin.com\
 • DeepWiki — https://deepwiki.com\
 • Stitch — https://stitch.google.com/docs\
-• Google Home MCP developer — https://developers.home.google.com/mcp/developer?hl=ru
+• Google Home MCP developer — https://developers.home.google.com/mcp/developer?hl=ruGemini Agent / LiveGemini Agent, Gemini Live — https://blog.google (new-gemini-agent).

@@ -70,4 +70,10 @@ VM 2–4 ГБ + 2,5 ГБ диск, Hermes в Linux-VM, защита от уда�
 • NanoClaw — контейнеры — изоляция — безопасные каналы\
 • Hermes — память — самообучение — личный агент\
 • memU — граф знаний — память — долгий контекст\
-• OpenClaw — комбайн macOS — интеграции — Mac mini
+• OpenClaw — комбайн macOS — интеграции — Mac miniOpenJarvisOllama + Open WebUI — https://openjarvis.io\
+\
+OpenBot — https://openbot.run\
+\
+Терминальные агенты (Ollama)\
+\
+Droid, Factory, Pi, Oh My Pi — https://omp.sh, Poolside, Cline, Claude Code, OpenCode, Copilot CLI, Qwen Code, DeepSeek Harness, Hermes, Cua Driver, Devin, DeepWiki.
