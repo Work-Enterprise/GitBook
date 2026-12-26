@@ -32,6 +32,7 @@
 * [🧭 Обзор системы](systema/obzor-sistemy.md)
 * [🧩 Mykhailo Framework 1.2](systema/mykhailo-framework.md)
 * [🧭 Контуры — Публично / Приватно / Работа](systema/kontury.md)
+* [💻 GitHub Copilot — разработчик, агенты и порядок](systema/github-copilot-razrabotchik.md)
 * [🗂️ PARA](systema/para.md)
 * [✅ GTD](systema/gtd.md)
 * [Scilab — численные вычисления](systema/scilab-chislennye-vychisleniya.md)
