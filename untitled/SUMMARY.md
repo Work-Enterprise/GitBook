@@ -50,3 +50,9 @@
 
 * [🤖 AI и BrandKit](ai-i-spravka/ai-i-brandkit.md)
 * [❓ FAQ и глоссарий](ai-i-spravka/faq-i-glossarii.md)
+
+***
+
+* [🧭 Work20mb — рабочие инструкции и Brand Hub](work20mb-instrukcii-brand-hub/README.md)
+  * [🌐 Работа 1 — аудит сайта work20mb.free.site.pro](work20mb-instrukcii-brand-hub/work-site.md)
+  * [🎨 Работа 2 — Agentic BrandKit](work20mb-instrukcii-brand-hub/agentic-brandkit.md)

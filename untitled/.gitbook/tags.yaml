@@ -1,0 +1,48 @@
+- tag: work-projects
+  kind: category
+  label: Рабочие проекты
+  note: Основные инструкции и проекты пользователя
+  emoji: 🗂️
+  color: blue
+- tag: site-pro
+  parent: work-projects
+  label: Сайт Pro
+  emoji: 🌐
+  color: cyan
+- tag: agentic-brandkit
+  parent: work-projects
+  label: Agentic BrandKit
+  emoji: 🎨
+  color: violet
+- tag: figma
+  parent: work-projects
+  label: Figma
+  emoji: 🧩
+  color: purple
+- tag: canva
+  parent: work-projects
+  label: Canva
+  emoji: 🖼️
+  color: pink
+- tag: notion
+  parent: work-projects
+  label: Notion
+  emoji: 📓
+- tag: google-drive
+  parent: work-projects
+  label: Google Drive
+  emoji: 📁
+  color: green
+- tag: github
+  parent: work-projects
+  label: GitHub
+  emoji: 💻
+- tag: facebook-business-suite
+  parent: work-projects
+  label: Facebook Business Suite
+  emoji: 📣
+  color: blue
+- tag: archive
+  label: Архив
+  note: Материалы, которые временно не участвуют в активной работе
+  emoji: 🗄️
